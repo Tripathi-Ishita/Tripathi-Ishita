@@ -1,64 +1,69 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero.svg" width="100%" alt="Ishita Tripathi">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6C7CE7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ishita+Tripathi+%F0%9F%91%8B;Software+Developer;Angular+%7C+TypeScript+%7C+React+Native;Building+with+LLMs+and+AI+Agents" alt="Typing SVG" />
+**Software engineer · backend systems and applied GenAI**<br>
+[Portfolio](https://tripathi-ishita.github.io) · [Resume](https://tripathi-ishita.github.io/Ishita_Tripathi_Resume.pdf)
 
-<br/>
+I'm a software engineer focused on backend systems and applied AI. At Stryker, I implemented the new file-upload module of a production Angular and TypeScript web application. Now I'm building the backend of an AI study assistant in Python, with FastAPI and LangGraph.
 
-**M.Tech CSE, MNNIT Allahabad** &nbsp;·&nbsp; **Ex-R&D Intern @ Stryker**
+Open to backend, full-stack and applied GenAI roles, in India and abroad.
 
-<br/>
+## Experience
 
-<img src="https://img.shields.io/badge/Open_to_SDE_roles-6C7CE7?style=for-the-badge" />
-<a href="https://www.linkedin.com/in/tripathiishita8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/Guzzleguts/"><img src="https://img.shields.io/badge/LeetCode_500%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="mailto:tripathiishita98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+**Stryker** · R&D Intern, Gurugram · Jul 2025 – Jun 2026<br>
+Application Upload Manager · Angular, TypeScript, RxJS, Web Workers
 
-</div>
+- Implemented the redesigned file-upload module in Stryker's existing web application, used for over-the-air software updates to medical devices. It is in production.
+- Moved the existing hashing, chunking and upload of files up to 15 GB off the browser's main thread into Web Workers, so the app stays responsive during uploads.
+- Replaced the page-blocking upload dialog with a dedicated upload page and a status panel, with live progress and cancellation.
 
----
+## Projects
 
-### 🌱 About me
+<a href="https://github.com/Tripathi-Ishita/ai-learning-companion"><img src="assets/cover-ai.svg" width="100%" alt="AI Learning Companion: step 1, a document uploaded in the sidebar; step 2, the question What is Docker? answered by the tutor agent"></a>
 
-I work with web-apps(Angular) and build mobile applications, and I'm currently working on LLM-powered
-systems — retrieval pipelines and multi-agent orchestration.
+### AI Learning Companion
+*In active development* · Python, FastAPI, LangGraph, LangChain, ChromaDB, pytest
 
-- 🏥 Spent 11 months at **Stryker** building an enterprise web application in
-  **Angular + TypeScript** — took a proof of concept to production, and optimised
-  **15 GB file uploads** by offloading chunking and hashing to Web Workers
-- 🤖 Built a **RAG + multi-agent learning assistant** with LangGraph, ChromaDB and FastAPI
-- 📱 Mobile apps in **React Native** and **Flutter**- cross- platform frameworks
-- 🧩 **500+** problems solved on LeetCode in C++
+Upload a document or a link, then ask about it. It works with PDFs, web pages, YouTube transcripts and notes, and every answer comes from your material, with the passages it was built from.
 
+- An LLM router sends each question to one of three LangGraph agents: tutor, quiz or research. Conversation memory is saved in SQLite.
+- Uploads are checked for type, size and unsafe file names, and a re-upload replaces the old chunks. Both are covered by pytest tests.
+- Loading the models on first use cut the API's import time from 97 s to 20 s.
 
----
+**In progress:** tests with a fake LLM in GitHub Actions CI. **Next:** PostgreSQL, JWT login, Docker Compose and an Angular frontend.
 
-### 🛠️ Tech I work with
+[Live demo](https://studybook-ai.streamlit.app) · [Code](https://github.com/Tripathi-Ishita/ai-learning-companion) · [Case study](https://tripathi-ishita.github.io/#ai-learning-companion)<br>
+<sub>The demo sleeps when idle. If it's asleep, wake it and give it a minute.</sub>
 
-<div align="center">
+<a href="https://github.com/Tripathi-Ishita/Task-Manager"><img src="assets/cover-task-manager.svg" width="100%" alt="Task Manager: start screen, day view, new task and delete dialog"></a>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### Task Manager
+React Native, TypeScript, Zustand, AsyncStorage
 
-</div>
+An Android task planner: create, edit, complete and delete scheduled tasks across 10 categories, with week-based navigation and daily progress. One reusable form handles create and edit, with inline checks for missing fields, past start times and invalid time ranges. Tasks persist on the device, and live weather comes from the OpenWeather API.
 
----
+[Live demo](https://task-manager-psi-beryl-84.vercel.app) · [Code](https://github.com/Tripathi-Ishita/Task-Manager) · [Case study](https://tripathi-ishita.github.io/#task-manager)
 
-### 📌 Featured work
+<a href="https://github.com/Tripathi-Ishita/V-Care"><img src="assets/cover-v-care.svg" width="100%" alt="V-Care: role choice, patient home, booking and doctor home"></a>
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[AI Learning Companion](https://github.com/Tripathi-Ishita/ai-learning-companion)** | RAG pipeline over your own documents, with tutor / quiz / research agents | LangGraph · ChromaDB · FastAPI |
-| **[Task Manager](https://github.com/Tripathi-Ishita/Task-Manager)** | Cross-platform task app with local persistence | React Native · TypeScript · Zustand |
-| **[V-Care](https://github.com/Tripathi-Ishita/V-Care)** | Healthcare app — appointments, reminders, first aid | Flutter · Firebase |
+### V-Care
+Flutter, Dart, Firebase
 
----
+A healthcare app prototype with separate patient and doctor sides: appointment booking by time slot, medicine reminders and first-aid guidance. Firebase Authentication routes each role to its own app.
 
+[Code](https://github.com/Tripathi-Ishita/V-Care) · [Case study](https://tripathi-ishita.github.io/#v-care)
 
+## Education
+
+**M.Tech, Computer Science and Engineering**, MNNIT Allahabad · 2026 · CGPA 8.70<br>
+**B.Tech, Information Technology**, REC Bijnor · 2024 · CGPA 7.97<br>
+**GATE 2024, Computer Science** · All India Rank 2,495
+
+## Skills
+
+**Backend and data:** Python, FastAPI, REST APIs, ChromaDB, Streamlit, Firebase<br>
+**Applied GenAI:** RAG, LangChain, LangGraph, AI agents, Groq API<br>
+**Frontend and mobile:** Angular, TypeScript, RxJS, Web Workers, React Native, Flutter<br>
+**Foundations:** C++, data structures and algorithms, pytest, Git
