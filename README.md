@@ -6,7 +6,7 @@
 **Software engineer · backend systems and applied GenAI**<br>
 [Portfolio](https://tripathi-ishita.github.io) · [Resume](https://tripathi-ishita.github.io/Ishita_Tripathi_Resume.pdf)
 
-I'm a software engineer focused on backend systems and applied AI. At Stryker, I implemented the new file-upload module of a production Angular and TypeScript web application. Now I'm building the backend of an AI study assistant in Python, with FastAPI and LangGraph.
+I'm a software engineer focused on backend systems and applied AI. At Stryker, I implemented the new upload feature of an Angular web app for medical-device software updates. Files of up to 15 GB now upload in the background, and the feature is live in production. Now I'm building the backend of an AI study assistant in Python, with FastAPI and LangGraph.
 
 Open to backend, full-stack and applied GenAI roles, in India and abroad.
 
